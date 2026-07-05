@@ -1,4 +1,4 @@
-from voice.voice_input import listen
+from voice.voice_output import listen
 
 query = listen()
 

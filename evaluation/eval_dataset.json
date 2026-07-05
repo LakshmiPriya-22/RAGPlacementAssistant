@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "What is the minimum CGPA required for TCS?",
+    "ground_truth": "TCS requires a minimum CGPA of 7.5 with no backlogs allowed.",
+    "category": "eligibility"
+  },
+  {
+    "id": 2,
+    "question": "What package does Infosys offer?",
+    "ground_truth": "Infosys offers a package of 42.9 LPA.",
+    "category": "package"
+  },
+  {
+    "id": 3,
+    "question": "Which company offers the highest package?",
+    "ground_truth": "Infosys offers the highest package of 42.9 LPA.",
+    "category": "package"
+  },
+  {
+    "id": 4,
+    "question": "How many backlogs does Amazon allow?",
+    "ground_truth": "Amazon allows a maximum of 1 backlog.",
+    "category": "eligibility"
+  },
+  {
+    "id": 5,
+    "question": "What is the minimum CGPA required for Google?",
+    "ground_truth": "Google requires a minimum CGPA of 7.4 with no backlogs allowed.",
+    "category": "eligibility"
+  },
+  {
+    "id": 6,
+    "question": "Which companies are bond-free?",
+    "ground_truth": "TCS, Infosys, Microsoft, IBM, and Intel are bond-free companies.",
+    "category": "bond"
+  },
+  {
+    "id": 7,
+    "question": "What is the tech focus of Amazon?",
+    "ground_truth": "Amazon's tech focus is C++ and key topics include DSA, C++, and LLD.",
+    "category": "technical"
+  },
+  {
+    "id": 8,
+    "question": "What is the minimum CGPA required for Microsoft?",
+    "ground_truth": "Microsoft requires a minimum CGPA of 6.1 and allows up to 1 backlog.",
+    "category": "eligibility"
+  },
+  {
+    "id": 9,
+    "question": "Which company has Python as its tech focus and offers above 40 LPA?",
+    "ground_truth": "Google uses Python as tech focus and offers 42.0 LPA, and Intel uses Python with 41.4 LPA.",
+    "category": "multi_hop"
+  },
+  {
+    "id": 10,
+    "question": "What package does Samsung R&D offer?",
+    "ground_truth": "Samsung R&D offers a package of 7.6 LPA.",
+    "category": "package"
+  },
+  {
+    "id": 11,
+    "question": "Which companies require CGPA above 8.0?",
+    "ground_truth": "Infosys (8.0), Accenture (8.2), Cognizant (8.4), SAP (8.4), HCL (8.4) require CGPA of 8.0 or above.",
+    "category": "eligibility"
+  },
+  {
+    "id": 12,
+    "question": "What is the bond duration for Deloitte?",
+    "ground_truth": "Deloitte has a bond duration of 1 year.",
+    "category": "bond"
+  },
+  {
+    "id": 13,
+    "question": "Which company allows the most backlogs?",
+    "ground_truth": "Several companies allow up to 2 backlogs including Amazon, Flipkart, IBM, Tech Mahindra, Qualcomm, Samsung R&D, HCL, Capgemini, Oracle, SAP, Accenture, and Cognizant.",
+    "category": "eligibility"
+  },
+  {
+    "id": 14,
+    "question": "What is the package offered by Qualcomm?",
+    "ground_truth": "Qualcomm offers a package of 41.3 LPA.",
+    "category": "package"
+  },
+  {
+    "id": 15,
+    "question": "What are the key topics for Google interview?",
+    "ground_truth": "Google interview focuses on DSA and Algorithms with Python as the tech focus.",
+    "category": "technical"
+  },
+  {
+    "id": 16,
+    "question": "Which company offers highest package among bond-free companies?",
+    "ground_truth": "Among bond-free companies, Infosys offers the highest package of 42.9 LPA, followed by Intel at 41.4 LPA.",
+    "category": "multi_hop"
+  },
+  {
+    "id": 17,
+    "question": "What is the minimum CGPA for Wipro?",
+    "ground_truth": "Wipro requires a minimum CGPA of 6.7 and allows up to 1 backlog.",
+    "category": "eligibility"
+  },
+  {
+    "id": 18,
+    "question": "Which companies use Java as their tech focus?",
+    "ground_truth": "Infosys, Cognizant, and Samsung R&D use Java as their tech focus.",
+    "category": "technical"
+  },
+  {
+    "id": 19,
+    "question": "What package does Capgemini offer?",
+    "ground_truth": "Capgemini offers a package of 38.3 LPA.",
+    "category": "package"
+  },
+  {
+    "id": 20,
+    "question": "Which company has the lowest minimum CGPA requirement?",
+    "ground_truth": "Samsung R&D has the lowest minimum CGPA requirement of 6.3.",
+    "category": "eligibility"
+  }
+]

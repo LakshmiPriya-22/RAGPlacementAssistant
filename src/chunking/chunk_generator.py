@@ -14,8 +14,8 @@ from src.ingestion.deduplicator import is_duplicate
 PROCESSED_DIR = ROOT_DIR / "data" / "processed"
 OUTPUT_FILE   = ROOT_DIR / "data" / "chunks" / "chunks.json"
 
-CHUNK_SIZE    = 1000   # characters (~200-250 tokens)
-CHUNK_OVERLAP = 200
+CHUNK_SIZE    = 600   # characters (~200-250 tokens)
+CHUNK_OVERLAP = 100
 
 
 def chunk_text(text, chunk_size=CHUNK_SIZE, overlap=CHUNK_OVERLAP):

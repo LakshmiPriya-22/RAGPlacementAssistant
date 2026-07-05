@@ -6,7 +6,7 @@ sys.path.append(str(ROOT_DIR))
 
 import os
 import tempfile
-from gtts import gTTS
+from gtts import gTTS # type: ignore
 
 
 def text_to_speech(text: str, lang: str = "en") -> str:
@@ -75,7 +75,7 @@ if __name__ == "__main__":
     print(f"Audio saved to: {path}")
 
     # Play using pygame
-    import pygame
+    import pygame # type: ignore
     pygame.mixer.init()
     pygame.mixer.music.load(path)
     pygame.mixer.music.play()
