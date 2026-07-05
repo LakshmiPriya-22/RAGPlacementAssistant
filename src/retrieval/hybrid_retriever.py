@@ -112,7 +112,7 @@ def hybrid_retrieve(query: str, top_k: int = 3) -> list[dict]:
     print(f"  Fused:  {len(fused)} unique chunks")
 
     # Step 4 — Rerank top 10 fused results
-    top_fused     = fused[:10]
+    top_fused     = fused[:15]
     reranked      = rerank(query, top_fused, top_k=top_k)
     print(f"  Final:  {len(reranked)} chunks after reranking")
 

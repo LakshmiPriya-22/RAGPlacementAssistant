@@ -37,7 +37,7 @@ def generate_answer(question: str) -> dict:
         }
     """
     # Phase 2: hybrid retrieve (dense + BM25 + rerank)
-    chunks  = hybrid_retrieve(question, top_k=3)
+    chunks  = hybrid_retrieve(question, top_k=5)
 
     context = build_context(chunks)
 
